@@ -1,6 +1,8 @@
-# redmatter-speed
+# [redmatter-speed]
 
 Maximum walking speed mod for [Red Matter](https://store.steampowered.com/app/966680/Red_Matter/)
+
+[redmatter-speed]: http://github.com/datacompboy/redmatter-speed
 
 ## Why
 
@@ -24,6 +26,8 @@ Red Matter's `UVRMovementCmp::TickSmoothLocomotion` (`RVA 0x00F1FC50`) ignores `
 The plugin verifies exact byte signatures at all target RVAs before applying `VirtualProtect` + memory writes + `FlushInstructionCache`.
 
 ## Installation
+
+If you use Vortex downloader, ensure that mod set to "Engine Injector" and install Ultimate ASI Loader using steps 1-2 below.
 
 1. Download Ultimate-ASI-Loader as `winmm-x64.zip` from [ThirteenAG/Ultimate-ASI-Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases).
 2. Place the x64 `winmm.dll` next to `RedMatter.exe`:
