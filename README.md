@@ -51,10 +51,10 @@ If you use Vortex downloader, ensure that mod set to "Engine Injector" and insta
 ## Building (Linux / MinGW-w64)
 
 ```bash
-make
+make                        # builds build/redmatter-speed.asi
+make package                # verifies DLL imports and builds dist/redmatter-speed.zip
+make package VERSION=v1.0.0 # builds versioned dist/redmatter-speed-v1.0.0.zip
 ```
-
-Output: `build/redmatter-speed.asi`.
 
 ## License
 
